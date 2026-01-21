@@ -1,0 +1,9 @@
+<div class="counter_container">
+  <ul>
+    @for (day of streak; track $index) {
+      <li>{{ day.weekDay }}</li>
+    }
+  </ul>
+
+  <button (click)="addDay()">Completed!</button>
+</div>

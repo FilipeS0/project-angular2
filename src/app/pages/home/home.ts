@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { Counter } from '../../components/counter/counter';
+import { Calendar } from '../../components/calendar/calendar';
 
 @Component({
   selector: 'app-home',
-  imports: [Counter],
+  imports: [Calendar],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })

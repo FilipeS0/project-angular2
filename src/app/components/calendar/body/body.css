@@ -1,0 +1,27 @@
+.body_container {
+  border: 2px solid black;
+  border-radius: 1rem;
+}
+
+.list {
+  display: flex;
+
+  list-style: none;
+
+  padding: 0.5rem;
+}
+
+.list > li {
+  text-align: center;
+  font-weight: bold;
+
+  padding: 0.5rem;
+  border: 2px solid black;
+  border-left: none;
+
+  min-width: 2rem;
+}
+
+.list > li:first-child {
+  border-left: 2px solid black;
+}

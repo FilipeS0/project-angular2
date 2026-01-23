@@ -7,7 +7,7 @@
   </div>
 
   <div class="body_container">
-    <ul class="list">
+    <ul class="list calendar">
       <li>M</li>
       <li>S</li>
       <li>T</li>
@@ -17,13 +17,13 @@
       <li>S</li>
 
       @for (day of days; track $index) {
-        <div class="day" [class.empty]="day === 0">
+        <li class="day" [class.empty]="day === 0">
           @if (day !== 0) {
-            <li>
-              {{ day }}
-            </li>
+            {{ day }}
+          } @else {
+            <span class="invisible">0</span>
           }
-        </div>
+        </li>
       }
     </ul>
   </div>

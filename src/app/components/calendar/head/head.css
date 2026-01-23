@@ -49,11 +49,15 @@
 
   padding: 0.5rem;
   border: 2px solid black;
-  border-left: none;
-
   min-width: 2rem;
 }
 
-.list > li:first-child {
-  border-left: 2px solid black;
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+}
+
+.invisible {
+  opacity: 0;
 }

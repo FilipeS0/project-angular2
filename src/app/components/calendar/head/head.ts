@@ -19,8 +19,7 @@ export class Head implements OnInit {
   days: number[] = [];
 
   ngOnInit(): void {
-    this.dateToday = new Date();
-    this.generateMonth();
+    this.update();
   }
 
   nextMonth() {
@@ -34,8 +33,15 @@ export class Head implements OnInit {
 
   update(): void {
     this.days = [];
-    this.monthString = this.dateToday.toLocaleString('default', { month: 'long' });
+
     this.year = this.dateToday.getFullYear();
+    this.month = this.dateToday.getMonth();
+
+    this.monthString = this.dateToday.toLocaleString('default', {
+      month: 'long',
+    });
+
+    this.daysInMonth = new Date(this.year, this.month + 1, 0).getDate();
     this.startWeekDay = new Date(this.year, this.month, 1).getDay();
 
     this.generateMonth();
@@ -48,6 +54,10 @@ export class Head implements OnInit {
 
     for (let day = 1; day <= this.daysInMonth; day++) {
       this.days.push(day);
+    }
+
+    while (this.days.length < 42) {
+      this.days.push(0);
     }
   }
 }

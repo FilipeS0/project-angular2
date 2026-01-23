@@ -1,10 +1,9 @@
 import { Component } from '@angular/core';
 import { Head } from './head/head';
-import { Body } from './body/body';
 
 @Component({
   selector: 'app-calendar',
-  imports: [Head, Body],
+  imports: [Head],
   templateUrl: './calendar.html',
   styleUrl: './calendar.css',
 })

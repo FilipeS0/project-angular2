@@ -2,7 +2,29 @@
   <h1>{{ year }}</h1>
   <div class="month_menu">
     <button (click)="previousMonth()">&lt;</button>
-    <h2>{{ month }}</h2>
+    <h2>{{ monthString }}</h2>
     <button (click)="nextMonth()">&gt;</button>
+  </div>
+
+  <div class="body_container">
+    <ul class="list">
+      <li>M</li>
+      <li>S</li>
+      <li>T</li>
+      <li>W</li>
+      <li>T</li>
+      <li>F</li>
+      <li>S</li>
+
+      @for (day of days; track $index) {
+        <div class="day" [class.empty]="day === 0">
+          @if (day !== 0) {
+            <li>
+              {{ day }}
+            </li>
+          }
+        </div>
+      }
+    </ul>
   </div>
 </div>
